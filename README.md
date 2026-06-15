@@ -1,6 +1,12 @@
 # 🪔 පින්බර පොසොන් මඟල්‍යක් වේවා! 🙏
 ### AI-Powered Poson Festival Greeting Card Generator
 
+
+
+<img width="862" height="481" alt="imgi_17_Gemini_Generated_Image_b8zftbb8zftbb8zf" src="https://github.com/user-attachments/assets/3d5d39a6-b94f-4177-a24c-e8ec984514ff" />
+
+
+
 An innovative, serverless single-page web application built to celebrate the sacred **Poson Festival** in Sri Lanka. This platform empowers users to instantly generate unique, premium digital greeting cards using AI, add personalized blessings in Sinhala or English, and share them seamlessly across social media platforms like WhatsApp and Facebook.
 
 ## ⚡ Key Features
@@ -32,4 +38,4 @@ Clone the repository and set up your local environment file:
 git clone [https://github.com/HansakaV/poson-card-generator.git](https://github.com/HansakaV/poson-card-generator.git)
 cd poson-card-generator
 npm install
-<img width="862" height="481" alt="imgi_17_Gemini_Generated_Image_b8zftbb8zftbb8zf" src="https://github.com/user-attachments/assets/3d5d39a6-b94f-4177-a24c-e8ec984514ff" />
+
