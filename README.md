@@ -35,7 +35,7 @@ An innovative, serverless single-page web application built to celebrate the sac
 
 Clone the repository and set up your local environment file:
 
-git clone [https://github.com/HansakaV/poson-card-generator.git](https://github.com/HansakaV/poson-card-generator.git)
-cd poson-card-generator
+git clone [https://github.com/HansakaV/poson-greetings.git](https://github.com/HansakaV/poson-greetings.git)
+cd poson-greetings
 npm install
 
