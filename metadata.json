@@ -1,0 +1,6 @@
+{
+  "name": "Poson Card Generator",
+  "description": "Generate custom digital Poson Festival greeting cards powered by AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
